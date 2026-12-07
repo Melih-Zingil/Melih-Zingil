@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-  <title id="title">What I work on</title>
-  <desc id="desc">Frontend architecture, backend and event-driven systems, platform and delivery, AI-assisted engineering.</desc>
+  <title id="title">What I do</title>
+  <desc id="desc">Product management, business analysis, forward deployed engineering and AI-assisted delivery.</desc>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0f1938"/>
@@ -24,7 +24,7 @@
     </style>
   </defs>
 
-  <!-- 1. Frontend -->
+  <!-- 1. Product -->
   <g clip-path="url(#c1)">
     <rect x="10" y="10" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
     <rect x="10" y="10" width="580" height="4" fill="#ffb020"/>
@@ -32,15 +32,19 @@
       <animate attributeName="x" values="-150;600" dur="4s" repeatCount="indefinite"/>
     </rect>
     <circle cx="74" cy="78" r="34" fill="#ffb020" fill-opacity="0.12" stroke="#ffb020" stroke-width="2"/>
-    <text x="74" y="87" text-anchor="middle" class="m" font-size="24" font-weight="700" fill="#ffb020">&lt;/&gt;</text>
-    <text x="126" y="64" class="m k" fill="#ffb020">FRONTEND</text>
-    <text x="126" y="96" class="t h">Frontend Architecture</text>
-    <text x="40" y="140" class="t b">▸ Angular micro-frontends with Module Federation</text>
-    <text x="40" y="164" class="t b">▸ Shared UI library &amp; design-system components</text>
-    <text x="40" y="188" class="t b">▸ Signals + RxJS state, i18n-first screens</text>
+    <circle cx="74" cy="78" r="20" fill="none" stroke="#ffb020" stroke-width="2.5"/>
+    <circle cx="74" cy="78" r="10" fill="none" stroke="#ffb020" stroke-width="2.5">
+      <animate attributeName="r" values="10;13;10" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="74" cy="78" r="3.5" fill="#ffb020"/>
+    <text x="126" y="64" class="m k" fill="#ffb020">PRODUCT</text>
+    <text x="126" y="96" class="t h">Product Management</text>
+    <text x="40" y="140" class="t b">▸ Roadmaps shaped by real customer pain</text>
+    <text x="40" y="164" class="t b">▸ Requirements, acceptance criteria &amp; trade-offs</text>
+    <text x="40" y="188" class="t b">▸ Prioritizing by impact, not by noise</text>
   </g>
 
-  <!-- 2. Backend -->
+  <!-- 2. Analysis -->
   <g clip-path="url(#c2)">
     <rect x="610" y="10" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
     <rect x="610" y="10" width="580" height="4" fill="#38bdf8"/>
@@ -48,15 +52,19 @@
       <animate attributeName="x" values="450;1200" dur="4s" begin="1s" repeatCount="indefinite"/>
     </rect>
     <circle cx="674" cy="78" r="34" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="2"/>
-    <text x="674" y="87" text-anchor="middle" class="m" font-size="24" font-weight="700" fill="#38bdf8">{ }</text>
-    <text x="726" y="64" class="m k" fill="#38bdf8">BACKEND</text>
-    <text x="726" y="96" class="t h">Services &amp; Events</text>
-    <text x="640" y="140" class="t b">▸ Java / Spring Boot microservices</text>
-    <text x="640" y="164" class="t b">▸ Kafka pipelines, change data capture</text>
-    <text x="640" y="188" class="t b">▸ PostgreSQL: indexes, query plans, row-level security</text>
+    <g fill="#38bdf8">
+      <rect x="658" y="80" width="8" height="14" rx="2"><animate attributeName="height" values="14;8;14" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="80;86;80" dur="2.2s" repeatCount="indefinite"/></rect>
+      <rect x="670" y="70" width="8" height="24" rx="2"><animate attributeName="height" values="24;16;24" dur="2.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="70;78;70" dur="2.2s" begin="0.3s" repeatCount="indefinite"/></rect>
+      <rect x="682" y="62" width="8" height="32" rx="2"><animate attributeName="height" values="32;22;32" dur="2.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="62;72;62" dur="2.2s" begin="0.6s" repeatCount="indefinite"/></rect>
+    </g>
+    <text x="726" y="64" class="m k" fill="#38bdf8">ANALYSIS</text>
+    <text x="726" y="96" class="t h">Business Analysis</text>
+    <text x="640" y="140" class="t b">▸ Process mapping: as-is → to-be</text>
+    <text x="640" y="164" class="t b">▸ Root cause from the data itself, straight in SQL</text>
+    <text x="640" y="188" class="t b">▸ Specs that both developers and customers read</text>
   </g>
 
-  <!-- 3. Platform -->
+  <!-- 3. Field -->
   <g clip-path="url(#c3)">
     <rect x="10" y="230" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
     <rect x="10" y="230" width="580" height="4" fill="#a78bfa"/>
@@ -68,11 +76,11 @@
       <animateTransform attributeName="transform" type="rotate" values="0 74 298;60 74 298;60 74 298" keyTimes="0;0.2;1" dur="5s" repeatCount="indefinite"/>
     </polygon>
     <circle cx="74" cy="298" r="5" fill="#a78bfa"/>
-    <text x="126" y="284" class="m k" fill="#a78bfa">PLATFORM</text>
-    <text x="126" y="316" class="t h">Platform &amp; Delivery</text>
-    <text x="40" y="360" class="t b">▸ Kubernetes, Helm &amp; GitOps deployments</text>
-    <text x="40" y="384" class="t b">▸ CI pipelines and versioned release trains</text>
-    <text x="40" y="408" class="t b">▸ Observability: APM, Elasticsearch, Prometheus</text>
+    <text x="126" y="284" class="m k" fill="#a78bfa">IN THE FIELD</text>
+    <text x="126" y="316" class="t h">Forward Deployed Engineering</text>
+    <text x="40" y="360" class="t b">▸ Embedded with customer teams through go-live</text>
+    <text x="40" y="384" class="t b">▸ Production triage: logs, APM, Kafka, Kubernetes</text>
+    <text x="40" y="408" class="t b">▸ Data fixes with rollback plans and sign-off</text>
   </g>
 
   <!-- 4. AI -->
@@ -87,8 +95,8 @@
       <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
     </path>
     <text x="726" y="284" class="m k" fill="#34d399">AI · TOOLING</text>
-    <text x="726" y="316" class="t h">AI-assisted Engineering</text>
-    <text x="640" y="360" class="t b">▸ Agent harnesses for coding, review &amp; operations</text>
+    <text x="726" y="316" class="t h">AI-assisted Delivery</text>
+    <text x="640" y="360" class="t b">▸ Agent workflows for analysis, review &amp; ops</text>
     <text x="640" y="384" class="t b">▸ Impact analysis before every change</text>
     <text x="640" y="408" class="t b">▸ Turning incidents into rules the tools enforce</text>
   </g>

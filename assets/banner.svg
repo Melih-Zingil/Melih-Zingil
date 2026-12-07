@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Melih Zıngıl — Software Engineer</title>
-  <desc id="desc">Software engineer building distributed systems, micro-frontends and event-driven services.</desc>
+  <title id="title">Melih Zıngıl — Technical Product Manager, Business Analyst, Forward Deployed Engineer</title>
+  <desc id="desc">Technical product manager and business analyst who works hands-on with customers, data and production systems.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#060a14"/>
@@ -27,9 +27,9 @@
       <feGaussianBlur stdDeviation="3"/>
     </filter>
     <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
-    <clipPath id="type1"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;413;413" keyTimes="0;0.09;1" dur="16s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="type2"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;435;435" keyTimes="0;0.09;1" dur="16s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="type3"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;391;391" keyTimes="0;0.09;1" dur="16s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type1"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;391;391" keyTimes="0;0.09;1" dur="16s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type2"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;413;413" keyTimes="0;0.09;1" dur="16s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type3"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;424;424" keyTimes="0;0.09;1" dur="16s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
     <clipPath id="type4"><rect x="96" y="226" width="0" height="34"><animate attributeName="width" values="0;413;413" keyTimes="0;0.09;1" dur="16s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
 
@@ -108,7 +108,7 @@
     <!-- left: intro -->
     <text x="72" y="92" font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="18" fill="#ffb020" letter-spacing="1">// hello, world — I'm</text>
     <text x="68" y="156" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="url(#nameFill)" letter-spacing="-1">Melih Zıngıl</text>
-    <text x="72" y="196" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#a9b6d8">Software Engineer  ·  Distributed Systems  ·  Full-stack</text>
+    <text x="72" y="196" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#a9b6d8">Technical PM  ·  Business Analyst  ·  Forward Deployed Engineer</text>
 
     <!-- terminal line with rotating messages -->
     <g font-family="Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="20">
@@ -117,31 +117,31 @@
 
       <g opacity="0">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" dur="16s" begin="0s" repeatCount="indefinite"/>
-        <text x="100" y="250" fill="#e6ebff" textLength="407" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">building micro-frontends with Angular</text>
+        <text x="100" y="250" fill="#e6ebff" textLength="385" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">turning field problems into product</text>
         <rect x="100" y="233" width="10" height="22" fill="#ffb020">
-          <animate attributeName="x" values="100;511;511" keyTimes="0;0.09;1" dur="16s" begin="0s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="100;489;489" keyTimes="0;0.09;1" dur="16s" begin="0s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" dur="16s" begin="4s" repeatCount="indefinite"/>
-        <text x="100" y="250" fill="#e6ebff" textLength="429" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">shipping event-driven services on Kafka</text>
+        <text x="100" y="250" fill="#e6ebff" textLength="407" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">writing specs engineers actually ship</text>
         <rect x="100" y="233" width="10" height="22" fill="#ffb020">
-          <animate attributeName="x" values="100;533;533" keyTimes="0;0.09;1" dur="16s" begin="4s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="100;511;511" keyTimes="0;0.09;1" dur="16s" begin="4s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" dur="16s" begin="8s" repeatCount="indefinite"/>
-        <text x="100" y="250" fill="#e6ebff" textLength="385" lengthAdjust="spacingAndGlyphs" clip-path="url(#type3)">keeping Kubernetes workloads boring</text>
+        <text x="100" y="250" fill="#e6ebff" textLength="418" lengthAdjust="spacingAndGlyphs" clip-path="url(#type3)">debugging production next to customers</text>
         <rect x="100" y="233" width="10" height="22" fill="#ffb020">
-          <animate attributeName="x" values="100;489;489" keyTimes="0;0.09;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+          <animate attributeName="x" values="100;522;522" keyTimes="0;0.09;1" dur="16s" begin="8s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
         </rect>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.25;1" dur="16s" begin="12s" repeatCount="indefinite"/>
-        <text x="100" y="250" fill="#e6ebff" textLength="407" lengthAdjust="spacingAndGlyphs" clip-path="url(#type4)">pairing with AI agents to ship faster</text>
+        <text x="100" y="250" fill="#e6ebff" textLength="407" lengthAdjust="spacingAndGlyphs" clip-path="url(#type4)">pairing with AI agents to move faster</text>
         <rect x="100" y="233" width="10" height="22" fill="#ffb020">
           <animate attributeName="x" values="100;511;511" keyTimes="0;0.09;1" dur="16s" begin="12s" repeatCount="indefinite"/>
           <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
