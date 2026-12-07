@@ -8,21 +8,11 @@ I still enjoy the business side of the job. I just prefer being close enough to 
 
 ### What I work on
 
-- Billing systems, business rules and workflows
 - API integrations, reporting and data validation
-- Role-based access and configurable features
 - Frontend and backend changes, including pull requests
 - Production issues, data fixes and release processes
 
 Most of my day-to-day work happens in private repositories.
-
-### Things I learned the hard way
-
-- If a pipeline fails at the very last step, check what already got published before you rerun it.
-- `ORDER BY id DESC LIMIT 1000` is not a sample. Those are just your newest rows.
-- Don't run a data fix without a rollback script.
-- A successful API response doesn't necessarily mean the business process worked.
-- In production, understand what's happening before you touch anything.
 
 ### What I use
 
