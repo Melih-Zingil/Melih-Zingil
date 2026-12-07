@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">What I work on</title>
+  <desc id="desc">Frontend architecture, backend and event-driven systems, platform and delivery, AI-assisted engineering.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1938"/>
+      <stop offset="1" stop-color="#0a1126"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="10" y="10" width="580" height="200" rx="16"/></clipPath>
+    <clipPath id="c2"><rect x="610" y="10" width="580" height="200" rx="16"/></clipPath>
+    <clipPath id="c3"><rect x="10" y="230" width="580" height="200" rx="16"/></clipPath>
+    <clipPath id="c4"><rect x="610" y="230" width="580" height="200" rx="16"/></clipPath>
+    <style>
+      .t  { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .m  { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+      .h  { font-size: 26px; font-weight: 700; fill: #f3f5ff; }
+      .k  { font-size: 14px; letter-spacing: 2px; }
+      .b  { font-size: 18px; fill: #b6c2e2; }
+    </style>
+  </defs>
+
+  <!-- 1. Frontend -->
+  <g clip-path="url(#c1)">
+    <rect x="10" y="10" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
+    <rect x="10" y="10" width="580" height="4" fill="#ffb020"/>
+    <rect x="10" y="10" width="160" height="4" fill="url(#shimmer)" opacity="0.8">
+      <animate attributeName="x" values="-150;600" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="74" cy="78" r="34" fill="#ffb020" fill-opacity="0.12" stroke="#ffb020" stroke-width="2"/>
+    <text x="74" y="87" text-anchor="middle" class="m" font-size="24" font-weight="700" fill="#ffb020">&lt;/&gt;</text>
+    <text x="126" y="64" class="m k" fill="#ffb020">FRONTEND</text>
+    <text x="126" y="96" class="t h">Frontend Architecture</text>
+    <text x="40" y="140" class="t b">▸ Angular micro-frontends with Module Federation</text>
+    <text x="40" y="164" class="t b">▸ Shared UI library &amp; design-system components</text>
+    <text x="40" y="188" class="t b">▸ Signals + RxJS state, i18n-first screens</text>
+  </g>
+
+  <!-- 2. Backend -->
+  <g clip-path="url(#c2)">
+    <rect x="610" y="10" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
+    <rect x="610" y="10" width="580" height="4" fill="#38bdf8"/>
+    <rect x="610" y="10" width="160" height="4" fill="url(#shimmer)" opacity="0.8">
+      <animate attributeName="x" values="450;1200" dur="4s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="674" cy="78" r="34" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="2"/>
+    <text x="674" y="87" text-anchor="middle" class="m" font-size="24" font-weight="700" fill="#38bdf8">{ }</text>
+    <text x="726" y="64" class="m k" fill="#38bdf8">BACKEND</text>
+    <text x="726" y="96" class="t h">Services &amp; Events</text>
+    <text x="640" y="140" class="t b">▸ Java / Spring Boot microservices</text>
+    <text x="640" y="164" class="t b">▸ Kafka pipelines, change data capture</text>
+    <text x="640" y="188" class="t b">▸ PostgreSQL: indexes, query plans, row-level security</text>
+  </g>
+
+  <!-- 3. Platform -->
+  <g clip-path="url(#c3)">
+    <rect x="10" y="230" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
+    <rect x="10" y="230" width="580" height="4" fill="#a78bfa"/>
+    <rect x="10" y="230" width="160" height="4" fill="url(#shimmer)" opacity="0.8">
+      <animate attributeName="x" values="-150;600" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="74" cy="298" r="34" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-width="2"/>
+    <polygon points="74,278 91,288 91,308 74,318 57,308 57,288" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 74 298;60 74 298;60 74 298" keyTimes="0;0.2;1" dur="5s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="74" cy="298" r="5" fill="#a78bfa"/>
+    <text x="126" y="284" class="m k" fill="#a78bfa">PLATFORM</text>
+    <text x="126" y="316" class="t h">Platform &amp; Delivery</text>
+    <text x="40" y="360" class="t b">▸ Kubernetes, Helm &amp; GitOps deployments</text>
+    <text x="40" y="384" class="t b">▸ CI pipelines and versioned release trains</text>
+    <text x="40" y="408" class="t b">▸ Observability: APM, Elasticsearch, Prometheus</text>
+  </g>
+
+  <!-- 4. AI -->
+  <g clip-path="url(#c4)">
+    <rect x="610" y="230" width="580" height="200" rx="16" fill="url(#card)" stroke="#22305a" stroke-width="2"/>
+    <rect x="610" y="230" width="580" height="4" fill="#34d399"/>
+    <rect x="610" y="230" width="160" height="4" fill="url(#shimmer)" opacity="0.8">
+      <animate attributeName="x" values="450;1200" dur="4s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="674" cy="298" r="34" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-width="2"/>
+    <path d="M674 278 L679 293 L694 298 L679 303 L674 318 L669 303 L654 298 L669 293 Z" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <text x="726" y="284" class="m k" fill="#34d399">AI · TOOLING</text>
+    <text x="726" y="316" class="t h">AI-assisted Engineering</text>
+    <text x="640" y="360" class="t b">▸ Agent harnesses for coding, review &amp; operations</text>
+    <text x="640" y="384" class="t b">▸ Impact analysis before every change</text>
+    <text x="640" y="408" class="t b">▸ Turning incidents into rules the tools enforce</text>
+  </g>
+</svg>
